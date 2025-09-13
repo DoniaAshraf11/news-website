@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="CSS/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <!-- Your navigation bar here -->
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="HTML\politics.html">Politics</a></li>
+            <li><a href="HTML/Technology.html">Technology</a></li>
+            <li><a href="./HTML/sports.html">Sport</a></li>
+            <li><a href="HTML/health.html">health</a></li>
+        </ul>
+    </header>
+    <br>
+
+    <nav class="breaking-news-bar">
+        <h1 class="item">BREAKING NEWS!</h1>
+    </nav>
+
+    <br>
+
+    <div class="slideshow-container">
+
+        <!-- Full-width images with number and caption text -->
+        <div class="mySlides fade">
+          <div class="numbertext">1 / 4</div>
+          <a href="HTML/politics.html"><img src="images/gaza_war.jpg" style="width:100%" height="500px"></a>
+          <div class="text">Israel-Gaza: Strike collapses building during live BBC report.<br><a href="https://www.bbc.com/news/av/world-middle-east-57114168"><u>Read more</u></div>
+        </div>
+      
+        <div class="mySlides fade">
+          <div class="numbertext">2 / 4</div>
+          <a href="https://www.yahoo.com/news/dolphins-film-study-miami-offense-162232986.html"><img src="images/ball.jpg" style="width:100%" height="500px"></a>
+          <div class="text">Dolphins film study: How Miami’s offense got back on track without Tyreek Hill.<br><a href="https://www.yahoo.com/news/dolphins-film-study-miami-offense-162232986.html"><u>Read more</u></div>
+        </div>
+      
+        <div class="mySlides fade">
+          <div class="numbertext">3 / 4</div>
+          <img src="images/health_food.jpg" style="width:100%" height="600px">
+          <div class="text"> Season Health Snags $7M for Food-as-Medicine Platform<br><a href="https://medcitynews.com/2023/12/food-medicine-investment/"><u>Read more</u></a></div>
+        </div>
+    
+    
+        <div class="mySlides fade">
+            <div class="numbertext">4 / 4</div>
+            <a href="https://indianexpress.com/article/technology/artificial-intelligence/best-ai-robots-of-2023-robot-demo-videos-9069858/"> <img src="images/robot.jpg" style="width:100%" height="500px"></a>
+            <div class="text">15 robots powered by AI and their insane demo videos.<br><a href="https://indianexpress.com/article/technology/artificial-intelligence/best-ai-robots-of-2023-robot-demo-videos-9069858/"></a><u>Read more</u></div>
+          </div>
+        <!-- Next and previous buttons -->
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+      </div>
+      <br>
+      
+      <!-- The dots/circles -->
+      <div style="text-align:center">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+      </div>
+    <br>
+
+    
+    <main >
+      <section class="politics">
+          <a href="HTML/politics.html"><img class="imgp" src="images/palestine.jpg" ></a>
+          <h2>FREE PALESTINE</h2>
+          <article>
+              <p>اThe Palestinian teenagers I met who were running from ...</p>
+              <a href="HTML\politics.html">Read more</a>
+          </article>
+      </section>
+  
+      <section class="sport">
+          <a href="HTML/sports.html"><img class="imgs" src="https://img.youm7.com/large/2023121208070272.jpg" width="25%" height="100%"></a>
+<article>
+  <p>الأهلى يواصل الاستعداد فى السعودية لضربة البداية بمونديال الأندية
+  </p>
+  <a href="HTML/sports.html">Read more</a>
+</article>
+      </section>
+      <section class="health">
+         <a href="HTML/health.html"><img src="https://img.youm7.com/large/202108010250315031.jpg" alt=""></a>
+         <article>
+          <p>ليه الفراخ المشوية افضل... هتحسن صحة قلبك وتعزز مناعتك</p>
+          <a href="HTML/health.html">Read more</a>
+         </article>
+      </section>
+      <section class="technology">
+          <a href="HTML/technology.html"><img src="https://img.youm7.com/large/201912020334473447.jpg" ></a>
+      <article>
+          <p>هاكرز يسرقون بيانات 2.5 مليون مستخدم فى هجوم على مؤسسة طبيه امريكية</p>
+          <a href="https://www.youm7.com/story/2023/12/12/%D9%87%D8%A7%D9%83%D8%B1%D8%B2-%D9%8A%D8%B3%D8%B1%D9%82%D9%88%D9%86-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-2-5-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D9%81%D9%89-%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89/6410737">Read more</a>
+      </article>
+      </section>
+  </main>
+  
+
+    <footer>
+        <!-- Your footer code here -->
+        <div class="social-media">
+            <a href="#" target="_blank">Facebook</a>
+            <a href="#" target="_blank">Twitter</a>
+            <a href="#" target="_blank">Instagram</a>
+        </div>
+    
+        <div class="copyright">
+            &copy; 2023 WEB QUEENS. All rights reserved.
+        </div>
+    
+        <div class="additional-links">
+            <a href="#">Privacy Policy</a><br>
+            <a href="#">Terms of Service</a><br>
+            <a href="#">Contact Us</a>
+        </div>
+    </footer>
+
+    <script>
+        // Your JavaScript code here
+        let slideIndex = 1;
+    showSlides(slideIndex);
+    
+    // Next/previous controls
+    function plusSlides(n) {
+      showSlides(slideIndex += n);
+    }
+    
+    // Thumbnail image controls
+    function currentSlide(n) {
+      showSlides(slideIndex = n);
+    }
+    
+    function showSlides(n) {
+      let i;
+      let slides = document.getElementsByClassName("mySlides");
+      let dots = document.getElementsByClassName("dot");
+      if (n > slides.length) {slideIndex = 1}
+      if (n < 1) {slideIndex = slides.length}
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex-1].style.display = "block";
+      dots[slideIndex-1].className += " active";
+    }
+    </script>
+</body>
+</html>
